@@ -266,3 +266,16 @@
     restart();
   });
 })();
+
+/* Abstract toggles: the button opens/closes its panel; the × closes it. */
+(function () {
+  document.querySelectorAll(".abs-toggle").forEach(function (btn) {
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if (!panel) return;
+    function set(open) { panel.hidden = !open; btn.setAttribute("aria-expanded", String(open)); }
+    btn.addEventListener("click", function () { set(panel.hidden); });
+    var x = panel.querySelector(".abs-close");
+    if (x) x.addEventListener("click", function () { set(false); btn.focus(); });
+    panel.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); btn.focus(); } });
+  });
+})();

@@ -85,8 +85,15 @@
           <p class="authors">Kaidi Zhang*, Pengyuan Guo*, Zhengtong Xu*, Caiyi Zhang, Huayi Gou, <span class="me">Guanlin Huang</span>, Aaron Lim, Anas Rafei, Yu She</p>
           <p class="venue">arXiv preprint, 2026 <span class="tag">Under review</span></p>
           <p class="note">* Equal contribution</p>
-          <p class="desc">A framework that composes learned manipulation skills through grounded steering and execution feedback. A VLM estimates the symbolic state and goal, a PDDL solver builds a skill plan, and an agentic harness steers each skill through language, visual pointing, or both, then verifies the outcome to guide phase transitions and replanning. Experiments in simulation and on a real robot show improved task following and recovery in long-horizon manipulation.</p>
-          <div class="btns"><a href="https://arxiv.org/abs/2611.32813">arXiv</a><a href="https://arxiv.org/pdf/2611.32813">PDF</a><a href="https://aaronzkd.github.io/atomic-policy/">Project page</a></div>
+          <div class="btns">
+            <button class="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-atomic-policy">Abstract</button>
+            <a href="https://arxiv.org/abs/2611.32813">arXiv</a>
+            <a href="https://aaronzkd.github.io/atomic-policy/">Project page</a>
+          </div>
+          <div class="abstract" id="abs-atomic-policy" hidden>
+            <button class="abs-close" type="button" aria-label="Close abstract">&times;</button>
+            <p>Long-horizon manipulation requires robots to translate task intent into physical interactions as the scene changes. Vision-language models (VLMs) offer semantic and spatial reasoning, while visuomotor policies provide fine-grained control. Yet ambiguous goals and dependencies between actions make their integration challenging. We introduce Atomic Policy, a framework that composes learned manipulation skills through grounded steering and execution feedback. A VLM estimates the symbolic state and goal, and a PDDL solver constructs a skill plan. An agentic harness steers each skill through language, visual pointing, or both, and verifies its outcome to guide phase transitions and replanning. A common phase-level interface supports specialized policies and generalist action models. Experiments in simulation and on a real robot show how Atomic Policy improves task following and supports recovery in complex, long-horizon manipulation.</p>
+          </div>
         </div>
       </article>
     </div>
