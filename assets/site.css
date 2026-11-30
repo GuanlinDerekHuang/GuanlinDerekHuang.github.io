@@ -127,7 +127,7 @@ details .news { margin-top: .45rem; }
 .venue { margin: .1rem 0 .5rem; font-style: italic; }
 .venue .tag { font-style: normal; font-size: .75rem; font-weight: 700; letter-spacing: .04em; color: var(--accent); background: var(--accent-soft); padding: .1rem .45rem; border-radius: 3px; margin-left: .35rem; }
 .desc { margin: 0 0 .5rem; font-size: .97rem; }
-.thumb.logo { background: var(--surface); object-fit: contain; }
+.thumb.logo, .thumb.fit { background: var(--surface); object-fit: contain; }
 .note { margin: 0 0 .5rem; font-size: .85rem; color: var(--muted); }
 .desc .tag { font-size: .75rem; font-weight: 700; letter-spacing: .04em; color: var(--accent); background: var(--accent-soft); padding: .1rem .45rem; border-radius: 3px; }
 .btns { display: flex; flex-wrap: wrap; gap: .4rem; }

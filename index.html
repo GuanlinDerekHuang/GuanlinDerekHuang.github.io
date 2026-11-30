@@ -29,6 +29,7 @@
     <div class="nav-right">
       <nav aria-label="Sections">
         <ul>
+          <li><a href="#news">News</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#projects">Projects</a></li>
@@ -67,17 +68,25 @@
     </div>
   </div>
 
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Nov 2026</time><span>Our preprint <a href="https://arxiv.org/abs/2611.32813">Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</a> is now on arXiv (under review).</span></li>
+    </ul>
+  </section>
+
   <section id="publications">
     <h2>Publications</h2>
     <div class="entries">
       <article class="entry">
-        <img class="thumb logo" src="assets/atomic-policy.png" alt="Mechanisms and Robotic Systems (MARS) Lab logo">
+        <a href="https://arxiv.org/abs/2611.32813"><img class="thumb fit" src="assets/atomic-policy-teaser.png" alt="Atomic Policy overview: a VLM reasons over a grounder, planner, and checker that compose atomic skills such as pick, place, and grasp, evaluated in simulation and on real-world tasks"></a>
         <div class="entry-body">
           <h3>Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</h3>
           <p class="authors">Kaidi Zhang*, Pengyuan Guo*, Zhengtong Xu*, Caiyi Zhang, Huayi Gou, <span class="me">Guanlin Huang</span>, Aaron Lim, Anas Rafei, Yu She</p>
-          <p class="venue">Under review, 2026</p>
+          <p class="venue">arXiv preprint, 2026 <span class="tag">Under review</span></p>
           <p class="note">* Equal contribution</p>
-          <p class="desc"><strong>Abstract:</strong> to be posted.</p>
+          <p class="desc">A framework that composes learned manipulation skills through grounded steering and execution feedback. A VLM estimates the symbolic state and goal, a PDDL solver builds a skill plan, and an agentic harness steers each skill through language, visual pointing, or both, then verifies the outcome to guide phase transitions and replanning. Experiments in simulation and on a real robot show improved task following and recovery in long-horizon manipulation.</p>
+          <div class="btns"><a href="https://arxiv.org/abs/2611.32813">arXiv</a><a href="https://arxiv.org/pdf/2611.32813">PDF</a><a href="https://aaronzkd.github.io/atomic-policy/">Project page</a></div>
         </div>
       </article>
     </div>
@@ -113,7 +122,7 @@
       <li>
         <h3>Undergraduate Research Assistant</h3><span class="when">Oct 2025 – Present</span>
         <p class="org">Mechanisms and Robotics Systems Lab (MARS), Purdue · Prof. Yu She</p>
-        <p class="what">Contributing to Atomic Policy, a framework that breaks long-horizon manipulation into task planning, visual grounding, action-specific Diffusion Policy skills, and execution checking, for an ongoing conference manuscript. Built the SmartData pipeline, developed UR5 and Franka Panda control workflows in MuJoCo and on hardware, and work with Ph.D. researchers on dexterous-hand and VLA/VLM policies.</p>
+        <p class="what">Contributing to Atomic Policy, a framework that breaks long-horizon manipulation into task planning, visual grounding, action-specific Diffusion Policy skills, and execution checking (<a href="https://arxiv.org/abs/2611.32813">arXiv preprint</a>, under review). Built the SmartData pipeline, developed UR5 and Franka Panda control workflows in MuJoCo and on hardware, and work with Ph.D. researchers on dexterous-hand and VLA/VLM policies.</p>
       </li>
       <li>
         <h3>Midwest Power Grid Capacity Expansion Study</h3><span class="when">Apr 2025 – Oct 2025</span>
